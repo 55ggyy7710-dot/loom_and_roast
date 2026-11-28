@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | Loom &amp; Roast</title>
+  <link rel="stylesheet" href="contact.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand">Loom &amp; Roast</a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Menu &amp; Services</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container contact-page">
+    <section class="page-intro">
+      <span class="eyebrow">Get in Touch</span>
+      <h1>Contact Loom &amp; Roast</h1>
+      <p>
+        Questions about study seating, student perks, private group tables, or feedback on your cup?
+        Send us a note and our team will get back to you.
+      </p>
+    </section>
+
+    <div class="contact-grid">
+      <section class="form-card" aria-labelledby="form-heading">
+        <h2 id="form-heading">Send a Message</h2>
+
+        <form action="#" method="post" class="contact-form">
+          <div class="field-group">
+            <label for="full-name">Full Name</label>
+            <input
+              type="text"
+              id="full-name"
+              name="full_name"
+              placeholder="Your name"
+              required
+            />
+          </div>
+
+          <div class="field-group">
+            <label for="email">Email Address</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="you@example.com"
+              required
+            />
+          </div>
+
+          <div class="field-group">
+            <label for="topic">Topic</label>
+            <select id="topic" name="topic">
+              <option value="general">General Question</option>
+              <option value="study-lounge">Work &amp; Study Lounge</option>
+              <option value="student-perks">Student Perks &amp; Discounts</option>
+              <option value="feedback">Feedback &amp; Suggestions</option>
+            </select>
+          </div>
+
+          <div class="field-group">
+            <label for="message">Message</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              placeholder="Tell us how we can help..."
+              required
+            ></textarea>
+          </div>
+
+          <button type="submit" class="submit-btn">Send Message</button>
+        </form>
+      </section>
+
+      <aside class="info-card" aria-labelledby="info-heading">
+        <h2 id="info-heading">Café Info</h2>
+        <p class="info-lead">
+          A calm corner near campus crafted for specialty coffee, focused study sessions, and slow mornings.
+        </p>
+
+        <ul class="info-list">
+          <li>
+            <strong>Location</strong>
+            <span>University District, Quiet Corner Lane</span>
+          </li>
+          <li>
+            <strong>Email</strong>
+            <span>hello@loomandroast.example</span>
+          </li>
+          <li>
+            <strong>Hours</strong>
+            <span>Sun–Wed: 7:00 AM – 11:00 PM · Thu: 7:00 AM – 1:00 AM</span>
+          </li>
+          <li>
+            <strong>Fri–Sat</strong>
+            <span>Fri: 1:00 PM – 1:00 AM · Sat: 8:00 AM – 11:00 PM</span>
+          </li>
+        </ul>
+
+        <div class="quick-links">
+          <a href="services.html" class="secondary-link">Explore Menu &amp; Services</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Loom &amp; Roast Café. All rights reserved.</p>
+      <a href="#top" class="back-top">Back to Top</a>
+    </div>
+  </footer>
+</body>
+</html>

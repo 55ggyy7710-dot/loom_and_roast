@@ -1,0 +1,455 @@
+/* =========================================
+   1. CSS Variables & Global Reset
+   ========================================= */
+:root {
+    --bg-cream: #FAF8F5;
+    --bg-sand: #F0EBE1;
+    --surface-white: #FFFFFF;
+    --espresso-dark: #2C221E;
+    --roast-brown: #6F4E37;
+    --matcha-accent: #4A6B53;
+    --text-muted: #5E544F;
+    --border-light: #DFD7CC;
+    --radius: 12px;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-cream);
+    color: var(--espresso-dark);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 90%;
+    max-width: 1120px;
+    margin: 0 auto;
+}
+
+.section-padding {
+    padding: 4rem 0;
+}
+
+.bg-sand {
+    background-color: var(--bg-sand);
+}
+
+/* =========================================
+   2. Icons Sizing & Styling
+   ========================================= */
+.icon-sm {
+    width: 24px;
+    height: 24px;
+    color: var(--roast-brown);
+}
+
+.icon-md {
+    width: 28px;
+    height: 28px;
+}
+
+.icon-hero {
+    width: 96px;
+    height: 96px;
+    color: var(--espresso-dark);
+}
+
+/* =========================================
+   3. Header & Consistent Navigation
+   ========================================= */
+.site-header {
+    background-color: var(--surface-white);
+    border-bottom: 1px solid var(--border-light);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0;
+}
+
+.brand-logo {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--espresso-dark);
+    text-decoration: none;
+    letter-spacing: -0.5px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--text-muted);
+    font-weight: 500;
+    padding: 0.4rem 0.75rem;
+    border-radius: 6px;
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.nav-links a:hover,
+.nav-links a:focus,
+.nav-links a.active {
+    background-color: var(--espresso-dark);
+    color: var(--surface-white);
+}
+
+/* =========================================
+   4. Hero Section & Icon Visual Box
+   ========================================= */
+.hero {
+    padding: 4rem 0;
+}
+
+.hero-grid {
+    display: flex;
+    align-items: center;
+    gap: 2.5rem;
+}
+
+.hero-text {
+    flex: 1.2;
+}
+
+.badge {
+    display: inline-block;
+    background-color: var(--bg-sand);
+    color: var(--roast-brown);
+    font-size: 0.85rem;
+    font-weight: 600;
+    padding: 0.35rem 0.85rem;
+    border-radius: 50px;
+    margin-bottom: 1rem;
+}
+
+.hero-text h1 {
+    font-size: 2.75rem;
+    line-height: 1.2;
+    margin-bottom: 1rem;
+}
+
+.hero-text p {
+    color: var(--text-muted);
+    font-size: 1.1rem;
+    margin-bottom: 1.75rem;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    border-radius: 8px;
+    font-weight: 600;
+    text-decoration: none;
+    border: 2px solid var(--espresso-dark);
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.btn-primary {
+    background-color: var(--espresso-dark);
+    color: var(--surface-white);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+    background-color: var(--roast-brown);
+    border-color: var(--roast-brown);
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: var(--espresso-dark);
+}
+
+.btn-outline:hover,
+.btn-outline:focus {
+    background-color: var(--espresso-dark);
+    color: var(--surface-white);
+}
+
+.hero-visual-box {
+    flex: 0.8;
+    background-color: var(--surface-white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius);
+    padding: 3rem 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(44, 34, 30, 0.06);
+}
+
+.hero-icon-circle {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background-color: var(--bg-sand);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1.25rem;
+}
+
+.visual-caption {
+    font-weight: 600;
+    color: var(--roast-brown);
+    font-size: 0.95rem;
+}
+
+/* =========================================
+   5. Flexbox Icon Cards
+   ========================================= */
+.section-header {
+    text-align: center;
+    max-width: 620px;
+    margin: 0 auto 2.5rem auto;
+}
+
+.section-header h2 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.card-container {
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.card {
+    flex: 1 1 300px;
+    background-color: var(--surface-white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius);
+    padding: 2rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    transition: transform 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+}
+
+.icon-badge {
+    width: 54px;
+    height: 54px;
+    border-radius: 12px;
+    background-color: var(--bg-sand);
+    color: var(--roast-brown);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1.25rem;
+}
+
+.icon-badge.matcha-tint {
+    background-color: #E6EFE8;
+    color: var(--matcha-accent);
+}
+
+.card h3 {
+    margin-bottom: 0.5rem;
+    color: var(--espresso-dark);
+}
+
+.card p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}
+
+/* =========================================
+   6. Split Layout, List & Table
+   ========================================= */
+.split-layout {
+    display: flex;
+    gap: 2.5rem;
+    align-items: flex-start;
+}
+
+.info-box,
+.table-box {
+    flex: 1;
+}
+
+.info-box h2,
+.table-box h2 {
+    margin-bottom: 1rem;
+}
+
+.feature-list {
+    margin: 1rem 0 1.5rem 1.25rem;
+    color: var(--text-muted);
+}
+
+.feature-list li {
+    margin-bottom: 0.6rem;
+}
+
+.external-note a {
+    color: var(--matcha-accent);
+    font-weight: 600;
+}
+
+.hours-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--surface-white);
+    border-radius: var(--radius);
+    overflow: hidden;
+    border: 1px solid var(--border-light);
+}
+
+.hours-table th,
+.hours-table td {
+    padding: 0.85rem 1rem;
+    text-align: left;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.hours-table th {
+    background-color: var(--espresso-dark);
+    color: var(--surface-white);
+}
+
+/* =========================================
+   7. Shared Form Styles (For Student 4)
+   ========================================= */
+.form-group {
+    margin-bottom: 1.25rem;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.4rem;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid var(--border-light);
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 1rem;
+    background-color: var(--surface-white);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--matcha-accent);
+    box-shadow: 0 0 0 3px rgba(74, 107, 83, 0.2);
+}
+
+/* =========================================
+   8. Footer
+   ========================================= */
+.site-footer {
+    background-color: var(--espresso-dark);
+    color: var(--bg-sand);
+    padding: 2rem 0;
+    margin-top: 2rem;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.site-footer a {
+    color: var(--surface-white);
+    text-decoration: none;
+}
+
+/* =========================================
+   9. Responsive Media Queries (Mobile/Tablet)
+   ========================================= */
+@media (max-width: 768px) {
+    .nav-wrapper,
+    .hero-grid,
+    .split-layout {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.5rem;
+    }
+
+    .hero-text h1 {
+        font-size: 2rem;
+    }
+
+    .hero-actions {
+        justify-content: center;
+    }
+
+    .hero-visual-box {
+        width: 100%;
+    }
+
+    .card {
+        align-items: center;
+        text-align: center;
+    }
+
+    .feature-list {
+        text-align: left;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+.card-container .card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.card-container .card:last-child img {
+    height: auto;
+    max-height: 450px;
+    object-fit: contain;
+}
